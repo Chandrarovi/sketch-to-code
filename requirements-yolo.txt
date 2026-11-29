@@ -1,0 +1,4 @@
+# Install the matching PyTorch GPU build first from:
+# https://pytorch.org/get-started/locally/
+# Then install this file.
+ultralytics>=8.2,<9

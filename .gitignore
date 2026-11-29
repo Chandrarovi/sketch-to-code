@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+models/*.pt
+models/*.onnx
+data/images/
+data/labels/
+*.ipynb_checkpoints
